@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">AZSOFT.JP profile header</title>
+  <desc id="desc">Systems engineer and independent builder working across AI systems, media, devices, and automation.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.52" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="28%" r="58%">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="#070a12"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#glow)"/>
+
+  <circle cx="1020" cy="74" r="102" fill="#6366f1" opacity="0.12" filter="url(#softGlow)"/>
+  <circle cx="1110" cy="300" r="86" fill="#d946ef" opacity="0.10" filter="url(#softGlow)"/>
+
+  <rect x="72" y="67" width="62" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="72" y="145" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="62" font-weight="760" letter-spacing="3">AZSOFT.JP</text>
+  <text x="75" y="190" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2.2">SYSTEMS ENGINEER / INDEPENDENT BUILDER</text>
+
+  <text x="75" y="252" fill="#e2e8f0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23" font-weight="520">AI SYSTEMS  ·  MEDIA  ·  DEVICES  ·  AUTOMATION</text>
+  <text x="75" y="295" fill="#64748b" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="17">Turning unusual ideas into systems that actually run.</text>
+
+  <g transform="translate(954 140)">
+    <path d="M0 72 C34 8 82 8 116 72 C150 136 198 136 232 72" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="72" r="7" fill="#22d3ee"/>
+    <circle cx="116" cy="72" r="7" fill="#818cf8"/>
+    <circle cx="232" cy="72" r="7" fill="#d946ef"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#334155" stroke-opacity="0.68"/>
+</svg>

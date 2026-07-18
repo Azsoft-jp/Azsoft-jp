@@ -1,71 +1,70 @@
-<div align="center">
+<p align="right">
+  <strong>日本語</strong> ·
+  <a href="./README.en.md">English</a> ·
+  <a href="./README.zh-CN.md">简体中文</a> ·
+  <a href="./README.ko.md">한국어</a> ·
+  <a href="./README.ru.md">Русский</a>
+</p>
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f766e,50:2563eb,100:111827&text=Azsoft-jp&fontColor=ffffff&fontSize=54&fontAlignY=38&desc=Web%20tools%2C%20device%20experiments%2C%20and%20media%20workflows&descAlignY=58&animation=fadeIn)
+<p align="center">
+  <img src="./assets/profile-hero.svg" alt="AZSOFT.JP — Systems Engineer / Independent Builder" width="100%">
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+practical+tools+for+web+and+devices;Cloudflare+Workers+%2F+Web+Bluetooth+%2F+TypeScript;Media+processing%2C+AI+voice%2C+and+small+hardware+experiments)](https://git.io/typing-svg)
+<p align="center">
+  <strong>変わったアイデアを、実際に動くシステムへ。</strong><br>
+  <sub>AIシステム、メディア処理、デバイス連携、自動化の境界を作っています。</sub>
+</p>
 
-[![Website](https://img.shields.io/badge/website-azsoft.jp-0f766e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://azsoft.jp)
-[![GitHub](https://img.shields.io/badge/github-Azsoft--jp-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Azsoft-jp)
-
-</div>
+<p align="center">
+  <a href="https://azsoft.jp">Website</a> ·
+  <a href="https://github.com/Azsoft-jp?tab=repositories">Repositories</a>
+</p>
 
 ## About
 
-I build small, focused tools around the points where browsers, devices, media, and automation meet.
+インフラ運用を本業にしながら、ブラウザ、デバイス、メディア、AIの境界にある仕組みを個人開発しています。
 
-- Based in Chiba, Japan
-- Working on Web Bluetooth and Cloudflare Workers experiments
-- Interested in media generation, embedded-adjacent workflows, and practical AI tooling
-- Keeping projects honest: useful first, flashy second
+アイデアをデモで終わらせず、実装、性能、安全性、観測、障害時の縮退や復旧まで含めて、実際に使える形へ落とし込むことを重視しています。
 
-## Focus Areas
-
-| Area | What I work on |
+| 領域 | 主な関心 |
 | --- | --- |
-| Web and edge apps | Cloudflare Workers, browser-first tools, static frontends, API glue |
-| Device workflows | Web Bluetooth clients, file transfer flows, hardware-adjacent utilities |
-| Media tools | Image/audio/video processing, waveform generation, WebGL experiments |
-| AI and datasets | Voice generation experiments, character conversation datasets, automation |
+| **AI Systems** | 状態認識、人格・記憶、音声生成、オーケストレーション |
+| **Browser & Devices** | Web Bluetooth、光学通信、ローカルファーストなデバイス連携 |
+| **Media & Audio** | 楽曲解析、Web Audio、WebCodecs、リアルタイム処理 |
+| **Operations** | 自動化、可観測性、再現性、障害復旧、ドキュメント整合性 |
 
-## Tech Stack
+## Selected Work
 
-<div align="center">
+| Project | What it does | Status |
+| --- | --- | --- |
+| **[DeckGhost](https://github.com/Azsoft-jp/DeckGhost-public)** | 楽曲解析と技法知識ベースから、選曲、CUE、トランジション、EQ、フェーダー、FXの演奏計画を生成・実行するブラウザベースのアルゴリズムDJエンジン。 | `PUBLIC` `ACTIVE` |
+| **[MCard-StarterKit](https://github.com/Azsoft-jp/MCard-StarterKit)** | メディア変換、フレーム生成、BLE転送、再送制御、エミュレーションを統合した、電子バッジ型デバイス向けのローカルファースト実験基盤。 | `PUBLIC` `ACTIVE` |
+| **[ColorGrid-Tx](https://github.com/Azsoft-jp/ColorGrid-Tx)** | ディスプレイとカメラを使い、適応的画像認識、誤り訂正、欠落検出、双方向再送を行う光学式データ転送プロトコル。 | `PUBLIC` `EXPERIMENTAL` |
+| **[WaveformGen](https://github.com/Azsoft-jp/WF-GEN)** | 画像と音声から、波形アニメーション付きMP4をブラウザ内で生成する5言語対応ツール。WebCodecsとWeb Workerで処理を完結。 | `PUBLIC` `STABLE` |
+| **[anticat](https://github.com/Azsoft-jp/anticat)** | 単語、真偽値、数値、論理、順序を「反対側」へ変換する、決定論的なRust製Unixフィルター。 | `PUBLIC` `LAB` |
 
-![Skills](https://skillicons.dev/icons?i=ts,js,nodejs,react,html,css,cloudflare,python,docker,linux,git,github&perline=6)
+## Private R&D
 
-</div>
+### Project Janus
 
-## Featured Work
+ゲーム状態分析、人格・記憶、音声生成、配信制御を接続するAI実況・配信基盤を開発しています。
 
-<div align="center">
+公開コードの展示ではなく、複数の知覚・判断・発話・操作系を、安全境界と監査可能性を保ちながら統合するための個人研究です。
 
-[![MCard-StarterKit](https://github-readme-stats.vercel.app/api/pin/?username=Azsoft-jp&repo=MCard-StarterKit&theme=tokyonight&hide_border=true)](https://github.com/Azsoft-jp/MCard-StarterKit)
-[![WF-GEN](https://github-readme-stats.vercel.app/api/pin/?username=Azsoft-jp&repo=WF-GEN&theme=tokyonight&hide_border=true)](https://github.com/Azsoft-jp/WF-GEN)
+`PRIVATE` `ACTIVE DEVELOPMENT`
 
-[![TalkScriptDatasets](https://github-readme-stats.vercel.app/api/pin/?username=Azsoft-jp&repo=TalkScriptDatasets&theme=tokyonight&hide_border=true)](https://github.com/Azsoft-jp/TalkScriptDatasets)
-[![Anime4K.js](https://github-readme-stats.vercel.app/api/pin/?username=Azsoft-jp&repo=Anime4K.js&theme=tokyonight&hide_border=true)](https://github.com/Azsoft-jp/Anime4K.js)
+## Engineering Principles
 
-</div>
+> **Evidence before assertion.** 断定より先に、証拠と鮮度を確認する。
+>
+> **Useful before flashy.** 見栄えより先に、使えることを証明する。
+>
+> **Design includes operations.** 実装だけでなく、観測、縮退、復旧、更新まで設計する。
 
-## GitHub Activity
+## Toolbox
 
-<div align="center">
+`TypeScript` · `Node.js` · `React` · `Python` · `Rust` · `Web Audio` · `WebCodecs` · `WebGL` · `Web Bluetooth` · `Cloudflare` · `Docker` · `Linux`
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Azsoft-jp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Azsoft-jp&layout=compact&theme=tokyonight&hide_border=true)
+---
 
-![Trophy](https://github-profile-trophy.vercel.app/?username=Azsoft-jp&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4)
-
-</div>
-
-## Current Direction
-
-- Improving clean, reusable starter kits for device-style web experiments
-- Exploring browser-side media processing pipelines
-- Keeping public repositories readable enough to be used as references later
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:111827,50:2563eb,100:0f766e)
-
-</div>
+<sub>この `README.md` が正本です。翻訳版は日本語版の内容を追随します。</sub>
